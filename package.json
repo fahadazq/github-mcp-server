@@ -1,0 +1,10 @@
+{
+  "name": "github-mcp-server",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "cd ui && npm install && npm run build",
+    "test": "cd ui && npm install && npm test",
+    "typecheck": "cd ui && npm install && npm run typecheck"
+  }
+}
